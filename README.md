@@ -22,7 +22,7 @@
 -  Currently working on **[E-Commerce (Al-ucaaz)](https://d2769orw11r84c.cloudfront.net/)** — full-stack store with a NestJS backend, now deploying to AWS EC2 via Docker + GitHub Actions CI/CD
 -  Recently shipped: backend CI/CD pipeline (GitHub Actions → EC2 Docker deploys), Nginx reverse proxy + SSL, and S3 + CloudFront frontend hosting
 -  Currently learning **Python** (on the road to ML/DL) and **Cybersecurity** (Kali Linux, pentesting fundamentals)
--  All of my projects are available at **[portfolio-murtuza-ahmed.vercel.app](https://www.murtuza-ahmed.app/)**
+-  All of my projects are available at **[portfolio-Murtuza-Ahmed](https://www.murtuza-ahmed.app/)**
 -  Ask me about **JavaScript, TypeScript, Next.js, React, Node.js, NestJS, Docker, AWS, MongoDB, PostgreSQL**
 -  Reach me at **murtuza.programmer@gmail.com**
 
