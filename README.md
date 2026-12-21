@@ -73,7 +73,7 @@
 
 | Project | What it is | Links |
 |---|---|---|
-| **Portfolio** | Personal portfolio — Next.js 14, TypeScript, MongoDB, admin panel | [Live](https://portfolio-murtuza-ahmed.vercel.app/) · [Repo](https://github.com/Murtuza-Ahmed/portfolio) |
+| **Portfolio** | Personal portfolio — Next.js 16, TypeScript, MongoDB, admin panel | [Live](https://www.murtuza-ahmed.app/) · [Repo](https://github.com/Murtuza-Ahmed/portfolio) |
 | **E-Commerce (Al-ucaaz)** | Full-stack store — React frontend, NestJS backend, Docker + AWS EC2 + CI/CD | [Live](https://d2769orw11r84c.cloudfront.net/) · [Backend](https://github.com/Murtuza-Ahmed/e-commerce-backend-nestjs) · [Frontend](https://github.com/Murtuza-Ahmed/e-commerce-frontend) |
 | **Todo App** | Task manager — NestJS + TypeORM + Neon PostgreSQL, hosted on AWS EC2 (Nginx + SSL) | [Live](https://todo-app-nestjs-frontend.vercel.app/) · [Repo](https://github.com/Murtuza-Ahmed/todo-app-nestjs) |
 
