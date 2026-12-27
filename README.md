@@ -94,4 +94,4 @@
 
 <a href="https://www.linkedin.com/in/murtuza-ahmed-36012628b/"><img align="center" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white&color=00FFFF" alt="Murtuza's LinkedIn" target="_blank"/></a>
 <a href="mailto:murtuza.programmer@gmail.com"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&color=00FFFF" alt="Murtuza's Email"/></a>
-<a href="https://portfolio-murtuza-ahmed.vercel.app/"><img align="center" src="https://img.shields.io/badge/Website-46BC99?style=for-the-badge&logo=About.me&logoColor=white" alt="Personal Website"/></a>
+<a href="https://www.murtuza-ahmed.app/"><img align="center" src="https://img.shields.io/badge/Website-46BC99?style=for-the-badge&logo=About.me&logoColor=white" alt="Personal Website"/></a>
